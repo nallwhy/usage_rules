@@ -93,6 +93,11 @@ if Code.ensure_loaded?(Igniter) do
     use Igniter.Mix.Task
 
     @impl Igniter.Mix.Task
+    def supports_umbrella?() do
+      true
+    end
+
+    @impl Igniter.Mix.Task
     def info(_argv, _composing_task) do
       %Igniter.Mix.Task.Info{
         # Groups allow for overlapping arguments for tasks by the same author
